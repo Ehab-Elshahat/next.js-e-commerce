@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🛒 Next.js E-commerce Website
 
-## Getting Started
+A full-featured **E-commerce web application** built with **Next.js (App Router)**.  
+The project includes dynamic product pages, cart management, checkout flow, user profile, and order tracking — all designed with modern UI using **Tailwind CSS** and connected to **Firebase** for authentication and data storage.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🔍 Product Browsing
+- Browse all products with clean UI
+- Dynamic product pages (`/products/[id]`)
+- Display product details, price, and available variations
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 🛒 Shopping Cart
+- Add / Remove products
+- Update quantity
+- Cart stored in global state (Zustand / Context)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 💳 Checkout Flow
+**Step-by-step checkout:**
+1. Cart page  
+2. Shipping Address page  
+3. Payment page (placeholder or integration ready)
 
-## Learn More
+### 👤 User Profile
+- Full profile page `/profile`
+- View order history (orders page)
+- Saved addresses
+- User settings
 
-To learn more about Next.js, take a look at the following resources:
+### 📦 Orders System
+- Place orders via checkout
+- Save orders in Firestore
+- Display all user orders in cards with status colors
+- Order details page (optional)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🔐 Authentication
+Using **Firebase Auth**:
+- Sign up / Sign in
+- Password reset
+- Protect user-related pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 📡 Database
+Using **Firebase Firestore**:
+- Products
+- Users
+- Orders
+- Addresses
 
-## Deploy on Vercel
+### 🎨 UI & Styling
+- Tailwind CSS
+- Reusable components
+- Responsive design (Mobile-first)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🧱 Tech Stack
+
+| Category | Technologies |
+|---------|--------------|
+| Framework | **Next.js 14 (App Router)** |
+| UI | **Tailwind CSS** |
+| State Management | Zustand / Context API |
+| Database | Firebase Firestore |
+| Auth | Firebase Authentication |
+| Deployment | Vercel |
+| Language | JavaScript |
+
+---
+
+
+
